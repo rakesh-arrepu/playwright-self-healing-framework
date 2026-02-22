@@ -1,0 +1,337 @@
+{
+  "usernameInput" : [ {
+    "strategy" : "id",
+    "value" : "username",
+    "priority" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "successRate" : "100.00%"
+  }, {
+    "strategy" : "name",
+    "value" : "username",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "css",
+    "value" : "input[type='text'][name='username']",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//input[@id='username' or @name='username']",
+    "priority" : 4,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "passwordInput" : [ {
+    "strategy" : "id",
+    "value" : "password",
+    "priority" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "successRate" : "100.00%"
+  }, {
+    "strategy" : "name",
+    "value" : "password",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "css",
+    "value" : "input[type='password'][name='password']",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//input[@id='password' or @name='password']",
+    "priority" : 4,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "loginButton" : [ {
+    "strategy" : "css",
+    "value" : "button[type='submit']",
+    "priority" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "successRate" : "100.00%"
+  }, {
+    "strategy" : "css",
+    "value" : "button.radius",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//button[@type='submit']",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "css",
+    "value" : "#login button",
+    "priority" : 4,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "errorMessage" : [ {
+    "strategy" : "css",
+    "value" : "#flash.error",
+    "priority" : 1,
+    "successCount" : 2,
+    "failureCount" : 0,
+    "successRate" : "100.00%"
+  }, {
+    "strategy" : "css",
+    "value" : ".flash.error",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//div[@id='flash' and contains(@class,'error')]",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "id",
+    "value" : "flash",
+    "priority" : 4,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "successMessage" : [ {
+    "strategy" : "css",
+    "value" : "#flash.success",
+    "priority" : 1,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "css",
+    "value" : ".flash.success",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//div[@id='flash' and contains(@class,'success')]",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "id",
+    "value" : "flash",
+    "priority" : 4,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "pageHeading" : [ {
+    "strategy" : "css",
+    "value" : "h3",
+    "priority" : 1,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//h3",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "css",
+    "value" : ".example h3",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "checkbox1" : [ {
+    "strategy" : "css",
+    "value" : "#checkboxes input:first-of-type",
+    "priority" : 1,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "(//form[@id='checkboxes']/input)[1]",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "css",
+    "value" : "form#checkboxes input:nth-of-type(1)",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "(//input[@type='checkbox'])[1]",
+    "priority" : 4,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "checkbox2" : [ {
+    "strategy" : "css",
+    "value" : "#checkboxes input:last-of-type",
+    "priority" : 1,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "(//form[@id='checkboxes']/input)[2]",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "css",
+    "value" : "form#checkboxes input:nth-of-type(2)",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "(//input[@type='checkbox'])[2]",
+    "priority" : 4,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "homepageCheckboxLink" : [ {
+    "strategy" : "css",
+    "value" : "a[href='/checkboxes']",
+    "priority" : 1,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//a[text()='Checkboxes']",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//a[contains(@href,'checkboxes')]",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "homepageLoginLink" : [ {
+    "strategy" : "css",
+    "value" : "a[href='/login']",
+    "priority" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "successRate" : "100.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//a[text()='Form Authentication']",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//a[contains(@href,'login')]",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "homepageAddRemoveLink" : [ {
+    "strategy" : "css",
+    "value" : "a[href='/add_remove_elements/']",
+    "priority" : 1,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//a[text()='Add/Remove Elements']",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//a[contains(@href,'add_remove_elements')]",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "addElementButton" : [ {
+    "strategy" : "xpath",
+    "value" : "//button[text()='Add Element']",
+    "priority" : 1,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "css",
+    "value" : "div.example > button",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//div[@class='example']/button[text()='Add Element']",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ],
+  "addRemovePageHeading" : [ {
+    "strategy" : "css",
+    "value" : "div.example h3",
+    "priority" : 1,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//h3[text()='Add/Remove Elements']",
+    "priority" : 2,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  }, {
+    "strategy" : "xpath",
+    "value" : "//div[@class='example']/h3",
+    "priority" : 3,
+    "successCount" : 0,
+    "failureCount" : 0,
+    "successRate" : "50.00%"
+  } ]
+}
